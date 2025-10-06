@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/chatify/static/css/main.890a29b6.css",
+    "main.js": "/chatify/static/js/main.221f2fd6.js",
+    "index.html": "/chatify/index.html",
+    "main.890a29b6.css.map": "/chatify/static/css/main.890a29b6.css.map",
+    "main.221f2fd6.js.map": "/chatify/static/js/main.221f2fd6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.890a29b6.css",
+    "static/js/main.221f2fd6.js"
+  ]
+}
